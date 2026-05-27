@@ -15,6 +15,7 @@ import Gallery from './pages/Gallery';
 import Contact from './pages/Contact';
 import Facilities from './pages/Facilities';
 import MandatoryDisclosure from './pages/MandatoryDisclosure';
+import ScrollToTop from './components/shared/ScrollToTop';
 
 const AuthenticatedApp = () => {
   const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
@@ -69,6 +70,7 @@ function App() {
     <AuthProvider>
       <QueryClientProvider client={queryClientInstance}>
         <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+          <ScrollToTop />
           <AuthenticatedApp />
         </Router>
         <Toaster />
