@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "mandatory_disclosures",
+  "info": {
+    "singularName": "mandatory-disclosure",
+    "pluralName": "mandatory-disclosures",
+    "displayName": "Mandatory Disclosure"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "richtext"
+    },
+    "text": {
+      "type": "blocks"
+    },
+    "document": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "cs"
+      ]
+    },
+    "title1": {
+      "type": "string"
+    }
+  }
+}
